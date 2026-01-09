@@ -48,9 +48,10 @@ body{
     text-align: center;
     margin:0 auto;
     max-width:2000px;
-    background-image: url('../assets/hero-bg.png');
+    background-image: linear-gradient(#ffffff48,#00193131,#30b86923),url('../assets/hero-bg.png');
     /* background-position:; */
     background-repeat: no-repeat;
+
     padding-top: 116px;
     background-size: cover;
     padding-bottom: 130px;
